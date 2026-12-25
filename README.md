@@ -80,7 +80,7 @@ Usei o Claude para transformar o protótipo do Figma em um design de alta fideli
 
 ## 8. Resultado
 
-- **Site no ar:** [https://giogoulartff.github.io/yosvie-magician-ui-case/](https://yosviemagician.co.uk/)
+- **Site no ar:** [[https://giogoulartff.github.io/yosvie-magician-ui-case/](https://yosviemagician.co.uk/)]
 O cliente já usa o site e deu um ótimo feedback. Acreditamos que o site ficou direto e intuitivo para os clientes dele, e a ideia agora é investir em novas funcionalidades a partir do retorno que vier.
 
 ## 9. Aprendizados
